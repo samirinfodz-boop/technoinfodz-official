@@ -619,16 +619,6 @@
       "subcat": "DELL"
     },
     {
-      "id": "1786352379838",
-      "name": "Dell Latitude 5480-i7-8850H | 8Go | SSD 256Go | NVIDIA MX130",
-      "price": "57500DA",
-      "cat": "حواسب محمولة",
-      "icon": "📦",
-      "desc": "المواصفات التقنية (نسخة i7 مع كارت شاشة منفصل):\n\nالمعالج: Intel Core i7-7600U (الجيل السابع، ثنائي النواة بـ 4 خيوط معالجة وتردد يصل إلى 3.90GHz مع ذاكرة كاش 4MB - أداء متكافئ وسريع في الاستهلاك اليومي).\n\nبطاقة الشاشة (GPU): NVIDIA GeForce 930MX (كارت شاشة منفصل يساعد في تسريع برامج التصميم، المونتاج الخفيف، والبرامج الهندسية).\n\nالذاكرة العشوائية (RAM): 8 Go DDR4 (قابلة للترقية).\n\nالتخزين: SSD 256 Go NVMe M.2 (استجابة وسرعة عالية في تشغيل النظام والبرامج).\n\nالشاشة: 14 بوصة Full HD / HD.\n\nالمنافذ والتوصيل: USB Type-C (مع DisplayPort)، 3 منافذ USB 3.0، HDMI، VGA، منفذ شبكة RJ45، وقارئ بطاقات SD.",
-      "img": "https://raw.githubusercontent.com/samirinfodz-boop/technoinfodz-official/main/assets/products/1786352379838.jpg",
-      "subcat": "DELL"
-    },
-    {
       "id": "1786352480934",
       "name": "Dell Latitude 5491 -i7-8850H | 8Go | SSD 256Go | NVIDIA MX130",
       "price": "63000DA",
