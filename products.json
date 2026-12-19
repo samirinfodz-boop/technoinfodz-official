@@ -619,16 +619,6 @@
       "subcat": "DELL"
     },
     {
-      "id": "1786352060774",
-      "name": "Dell Latitude 5410 -i5-10210U | 8Go | SSD 256Go | 14\"EC",
-      "price": "62000DA",
-      "cat": "حواسب محمولة",
-      "icon": "📦",
-      "desc": "المواصفات التقنية (جيل أحدث وأقوى):\n\nالمعالج: Intel Core i5-10210U (الجيل العاشر - 4 أنواة و 8 خيوط معالجة وتردد يصل إلى 4.20GHz مع أداء ممتاز في استهلاك الطاقة والإنتاجية).\n\nالذاكرة العشوائية (RAM): 8 Go DDR4 (قابلة للترقية حتى 32Go).\n\nالتخزين: SSD 256 Go NVMe M.2 (سرعة فائقة في الإقلاع ومعالجة البرامج والتطبيقات).\n\nالشاشة: 14 بوصة Full HD / HD (حجم متوازن للغاية ومريح للعمل المكتبي والتنقل).\n\nالمنافذ والتوصيل: USB Type-C (مع DisplayPort و Power Delivery)، منافذ USB 3.2 Gen 1، HDMI 1.4b، منفذ شبكة RJ45، وقارئ بطاقات MicroSD.",
-      "img": "https://raw.githubusercontent.com/samirinfodz-boop/technoinfodz-official/main/assets/products/1786352060774.jpg",
-      "subcat": "DELL"
-    },
-    {
       "id": "1786352260406",
       "name": "Dell Latitude 5480-7-7600U | 8Go | SSD 256Go | NVIDIA 930MX",
       "price": "55000DA",
