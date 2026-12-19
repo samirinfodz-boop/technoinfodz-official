@@ -619,16 +619,6 @@
       "subcat": "DELL"
     },
     {
-      "id": "1786353372788",
-      "name": "Dell Latitude 5580 -i7-7820HQ | 8Go | SSD 256Go | 15.6\"EC",
-      "price": "59000DA",
-      "cat": "حواسب محمولة",
-      "icon": "📦",
-      "desc": "المواصفات التقنية (معالج HQ عالي الأداء وشاشة كبيرة):\n\nالمعالج: Intel Core i7-7820HQ (الجيل السابع فئة HQ عالية الأداء، 4 أنواة و8 خيوط معالجة مع ذاكرة كاش 8MB وتردد يصل إلى 3.90GHz - أداء ممتاز للمهام الثقيلة والشاقة).\n\nالذاكرة العشوائية (RAM): 8 Go DDR4 (قابلة للترقية حتى 32Go).\n\nالتخزين: SSD 256 Go NVMe M.2 (سرعة فائقة في الإقلاع ومعالجة البيانات).\n\nالشاشة: 15.6 بوصة Full HD / HD (مريحة ومناسبة جداً للعمل المكتبي وإدخال البيانات).\n\nالمنافذ والتوصيل: USB Type-C (مع DisplayPort)، 3 منافذ USB 3.0، HDMI، VGA، منفذ شبكة RJ45، قارئ بطاقات SD، ولوحة أرقام جانبية (Numeric Keypad).",
-      "img": "https://raw.githubusercontent.com/samirinfodz-boop/technoinfodz-official/main/assets/products/1786353372788.jpg",
-      "subcat": "DELL"
-    },
-    {
       "id": "1786353531148",
       "name": "Dell Latitude 5591-i7-8850H | 8Go | SSD 256Go | 15.6\"EC",
       "price": "63000DA",
