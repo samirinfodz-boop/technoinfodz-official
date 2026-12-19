@@ -1,0 +1,17 @@
+{
+  "rewrites": [{
+    "source": "/product.html",
+    "has": [
+      { "type": "query", "key": "id", "value": "(?<id>.*)" },
+      { "type": "header", "key": "user-agent",
+        "value": ".*(facebookexternalhit|Twitterbot|WhatsApp|TelegramBot|LinkedInBot|Slackbot|Discordbot).*" }
+    ],
+    "destination": "/api/og-product?id=:id"
+  }],
+  "headers": [
+    { "source": "/assets/products/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+    { "source": "/admin-github.html",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] }
+  ]
+}
