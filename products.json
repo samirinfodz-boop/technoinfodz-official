@@ -609,16 +609,6 @@
       "trial_url": "https://github.com/samirinfodz-boop/technoinfodz-official/releases/download/TECHNO-GEST7.2026/TECHNO.GEST-2026.7.0-Demo.zip"
     },
     {
-      "id": "1786351199039",
-      "name": "Dell Latitude 5400- i5-8250U | 8Go | SSD 256Go | 14\"EC",
-      "price": "52000DA",
-      "cat": "حواسب محمولة",
-      "icon": "📦",
-      "desc": "المواصفات التقنية:\n\nالمعالج: Intel Core i5-8250U (الجيل الثامن رباعي النواة بثمانية خيوط معالجة - أداء ممتاز وموثوق للعمل والتطبيقات المكتبية).\n\nالذاكرة العشوائية (RAM): 8 Go DDR4 (أداء سلس وممتاز قابلة للترقية).\n\nالتخزين: SSD 256 Go M.2 NVMe (سرعة عالية في الإقلاع ومعالجة الملفات).\n\nالشاشة: 14 بوصة HD / FHD (حجم قياسي ومريح جداً للعمل اليومي الممتد).\n\nالتصميم والمنافذ: تصميم احترافي وأنيق من سلسلة Latitude الفاخرة، يضم منافذ متعددة مثل USB Type-C (مع DisplayPort)، USB 3.1، HDMI، منفذ شبكة RJ45، وقارئ بطاقات SD.",
-      "img": "https://raw.githubusercontent.com/samirinfodz-boop/technoinfodz-official/main/assets/products/1786351199039.jpg",
-      "subcat": "DELL"
-    },
-    {
       "id": "1786351614431",
       "name": "Dell Latitude 5400 -i5-8250U | 8Go | SSD 256Go | 14\" TACTIL",
       "price": "53500DA",
