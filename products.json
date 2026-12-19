@@ -619,16 +619,6 @@
       "subcat": "DELL"
     },
     {
-      "id": "1786353531148",
-      "name": "Dell Latitude 5591-i7-8850H | 8Go | SSD 256Go | 15.6\"EC",
-      "price": "63000DA",
-      "cat": "حواسب محمولة",
-      "icon": "📦",
-      "desc": "المواصفات التقنية (أداء خارق مع شاشة كبيرة):\n\nالمعالج: Intel Core i7-8850H (الجيل الثامن فئة H عالية الأداء، 6 أنواة حقيقية و12 خيط معالجة مع ذاكرة كاش 9MB وتردد يصل إلى 4.30GHz - أداء ممتاز جداً للبرامج الثقيلة والعمل المكثف).\n\nالذاكرة العشوائية (RAM): 8 Go DDR4 (قابلة للترقية حتى 32Go).\n\nالتخزين: SSD 256 Go NVMe M.2 (استجابة فائقة وسرعة عالية في تشغيل البرامج والنظام).\n\nالشاشة: 15.6 بوصة Full HD / HD (شاشة كبيرة ومريحة للعمل المكتبي وإدارة البرامج).\n\nالمنافذ والتوصيل: Thunderbolt 3 / USB Type-C، منافذ USB 3.1، HDMI، VGA، منفذ شبكة RJ45، قارئ بطاقات SD، بالإضافة إلى لوحة أرقام جانبية (Numeric Keypad).",
-      "img": "https://raw.githubusercontent.com/samirinfodz-boop/technoinfodz-official/main/assets/products/1786353531148.jpg",
-      "subcat": "DELL"
-    },
-    {
       "id": "1786353730692",
       "name": "Latitude 7200 Detachable - i7-8665U | 16Go | SSD 512Go | 12.3\" Tactile",
       "price": "77000DA",
