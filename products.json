@@ -619,16 +619,6 @@
       "subcat": "DELL"
     },
     {
-      "id": "1786352596085",
-      "name": "Dell Latitude 5500-I5 8265U - 8GB - 256GB SSD - 15.6\"EC",
-      "price": "59000DA",
-      "cat": "حواسب محمولة",
-      "icon": "📦",
-      "desc": "المواصفات التقنية (شاشة كبيرة مع لوحة أرقام جانبية NumPad):\n\nالمعالج: Intel Core i5-8265U (الجيل الثامن، 4 أنواة و8 خيوط معالجة وتردد يصل إلى 3.90GHz - أداء قوي وسلس للعمل المكتبي والبرامج الإدارية).\n\nالذاكرة العشوائية (RAM): 8 Go DDR4 (قابلة للترقية لإنتاجية أعلى).\n\nالتخزين: SSD 256 Go NVMe M.2 (سرعة فائقة في الإقلاع ومعالجة البيانات).\n\nالشاشة: 15.6 بوصة Full HD / HD (شاشة واسعة ومريحة جداً للعمل المكتبي وإدخال البيانات).\n\nالمنافذ والتوصيل: USB Type-C (مع DisplayPort وPower Delivery)، منافذ USB 3.1، HDMI، منفذ شبكة RJ45، وقارئ بطاقات MicroSD، بالإضافة إلى لوحة أرقام جانبية (Numeric Keypad).",
-      "img": "https://raw.githubusercontent.com/samirinfodz-boop/technoinfodz-official/main/assets/products/1786352596085.jpg",
-      "subcat": "DELL"
-    },
-    {
       "id": "1786352711198",
       "name": "Dell Latitude 5501-I5 9400H - 8GB - 256GB SSD - 15.6\"EC",
       "price": "71500DA",
