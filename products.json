@@ -609,16 +609,6 @@
       "trial_url": "https://github.com/samirinfodz-boop/technoinfodz-official/releases/download/TECHNO-GEST7.2026/TECHNO.GEST-2026.7.0-Demo.zip"
     },
     {
-      "id": "1786351753455",
-      "name": "Latitude 5400 - i7-8665U | 8Go | SSD 256Go | 14\"EC",
-      "price": "57000DA",
-      "cat": "حواسب محمولة",
-      "icon": "📦",
-      "desc": "المواصفات التقنية (نسخة المعالج العالي i7):\n\nالمعالج: Intel Core i7-8665U (الجيل الثامن رباعي النواة بثمانية خيوط معالجة وتردد يصل إلى 4.80GHz مع دعم تقنية vPro - أداء ممتاذ للمهام الصعبة والمتقدمة).\n\nالذاكرة العشوائية (RAM): 8 Go DDR4 (قابلة للترقية حتى 32Go لإنتاجية أعلى).\n\nالتخزين: SSD 256 Go NVMe (استجابة فائقة وإقلاع سريع جداً للنظام).\n\nالشاشة: 14 بوصة HD / Full HD (حجم مثالي للعمل اليومي المكتبي والميداني).\n\nالمنافذ والتوصيل: USB Type-C (مع DisplayPort), 3x USB 3.1, HDMI, منفذ شبكة RJ45, وقارئ بطاقات MicroSD.",
-      "img": "https://raw.githubusercontent.com/samirinfodz-boop/technoinfodz-official/main/assets/products/1786351753455.jpg",
-      "subcat": "DELL"
-    },
-    {
       "id": "1786366717001",
       "name": "ThinkPad 11E X360 💻 CELERON N4000  | 8Go | SSD 128Go | 11.6\" EC",
       "price": "35000DA",
