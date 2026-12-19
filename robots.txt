@@ -1,7 +1,0 @@
-User-agent: *
-Allow: /
-
-Disallow: /admin-github.html
-Disallow: /api/
-
-Sitemap: https://technoinfodz-official.vercel.app/sitemap.xml
