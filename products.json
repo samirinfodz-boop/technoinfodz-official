@@ -619,16 +619,6 @@
       "subcat": "DELL"
     },
     {
-      "id": "1786353730692",
-      "name": "Latitude 7200 Detachable - i7-8665U | 16Go | SSD 512Go | 12.3\" Tactile",
-      "price": "77000DA",
-      "cat": "حواسب محمولة",
-      "icon": "📦",
-      "desc": "المواصفات التقنية (تصميم مدمج هجين وعالي الأداء):\n\nالمعالج: Intel Core i7-8665U (الجيل الثامن رباعي النواة بـ 8 خيوط معالجة وتردد يصل إلى 4.80GHz مع تقنية vPro - أداء قوي وسلس).\n\nالذاكرة العشوائية (RAM): 16 Go LPDDR3 (سعة كبيرة فائقة السلاسة لتعدد المهام).\n\nالتخزين: SSD 256 Go NVMe M.2 (سرعة عالية في الاستجابة وإقلاع النظام).\n\nالشاشة: 12.3 بوصة Full HD+ Tactile (شاشة لمس قابلة للفصل عن لوحة المفاتيح) بزجاج Corning Gorilla Glass 5 المتين.\n\nالتصميم والتصنيع: تصميم هجين فاخر وخفيف الوزن يمكن استخدامه كجهاز حاسوب محمول أو كجهاز لوحي (Tablet)، ممتاذ للتنقل والعروض التفاعلية.\n\nالمنافذ والتوصيل: منافذ Thunderbolt 3 / USB Type-C، منفذ USB 3.1 Gen 1، وقارئ بطاقات MicroSD.",
-      "img": "https://raw.githubusercontent.com/samirinfodz-boop/technoinfodz-official/main/assets/products/1786353730692.jpg",
-      "subcat": "DELL"
-    },
-    {
       "id": "1786353841332",
       "name": "Latitude 7200 Detachable - i7-8665U | 16Go | SSD 256Go | 12.3\" Tactile",
       "price": "72500DA",
