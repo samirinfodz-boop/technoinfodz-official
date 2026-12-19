@@ -619,16 +619,6 @@
       "subcat": "DELL"
     },
     {
-      "id": "1786351925615",
-      "name": "Dell Latitude 7400-i7-8665U | 8Go | SSD 256Go | 14\"  Tactile",
-      "price": "60000DA",
-      "cat": "حواسب محمولة",
-      "icon": "📦",
-      "desc": "المواصفات التقنية (الفئة الفاخرة Premium):\n\nالمعالج: Intel Core i7-8665U (الجيل الثامن رباعي النواة بثمانية خيوط معالجة وتردد يصل إلى 4.80GHz مع تقنية vPro - أداء قوي وسلس للوظائف والمهام المتقدمة).\n\nالذاكرة العشوائية (RAM): 8 Go DDR4 (أداء ممتاز وسريع).\n\nالتخزين: SSD 256 Go NVMe M.2 (سرعة فائقة في معالجة البيانات وإقلاع النظام).\n\nالشاشة: 14 بوصة Full HD Tactile (تعتمد خاصية اللمس) بزجاج قوي وحواف نحيفة جداً.\n\nالتصميم والإنهاء: هيكل فاخر مصنوع من ألياف الكربون أو الألومنيوم، خفيف الوزن وأنيق مع متانة عالية ومنافذ متعددة (Thunderbolt 3 / USB-C, USB 3.1, HDMI, MicroSD).",
-      "img": "https://raw.githubusercontent.com/samirinfodz-boop/technoinfodz-official/main/assets/products/1786351925615.jpg",
-      "subcat": "DELL"
-    },
-    {
       "id": "1786352060774",
       "name": "Dell Latitude 5410 -i5-10210U | 8Go | SSD 256Go | 14\"EC",
       "price": "62000DA",
