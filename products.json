@@ -619,16 +619,6 @@
       "subcat": "DELL"
     },
     {
-      "id": "1786352711198",
-      "name": "Dell Latitude 5501-I5 9400H - 8GB - 256GB SSD - 15.6\"EC",
-      "price": "71500DA",
-      "cat": "حواسب محمولة",
-      "icon": "📦",
-      "desc": "المواصفات التقنية (معالج فئة H قوي وشاشة كبيرة):\n\nالمعالج: Intel Core i5-9400H (الجيل التاسع فئة H عالية الأداء، 4 أنواة و8 خيوط معالجة وتردد يصل إلى 4.30GHz مع ذاكرة كاش 8MB - أداء قوي جداً للمهام المكثفة).\n\nالذاكرة العشوائية (RAM): 8 Go DDR4 (قابلة للترقية حتى 32Go).\n\nالتخزين: SSD 256 Go NVMe M.2 (استجابة وسرعة عالية في تشغيل النظام والبرامج).\n\nالشاشة: 15.6 بوصة Full HD / HD (مريحة ومناسبة جداً للعمل المكتبي الطويل وإدخال البيانات).\n\nالمنافذ والتوصيل: Thunderbolt 3 / USB Type-C، منافذ USB 3.1، HDMI، منفذ شبكة RJ45، قارئ بطاقات MicroSD، ولوحة أرقام جانبية (Numeric Keypad).",
-      "img": "https://raw.githubusercontent.com/samirinfodz-boop/technoinfodz-official/main/assets/products/1786352711198.jpg",
-      "subcat": "DELL"
-    },
-    {
       "id": "1786353095854",
       "name": "Dell Latitude 7490 -I5 8350 - 8GB - 256GB SSD - 14\" TACTIL",
       "price": "55000DA",
