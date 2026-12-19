@@ -619,16 +619,6 @@
       "subcat": "DELL"
     },
     {
-      "id": "1786352480934",
-      "name": "Dell Latitude 5491 -i7-8850H | 8Go | SSD 256Go | NVIDIA MX130",
-      "price": "63000DA",
-      "cat": "حواسب محمولة",
-      "icon": "📦",
-      "desc": "التقنية (فئة الأداء العالي والأشغال الشاقة):\n\nالمعالج: Intel Core i7-8850H (الجيل الثامن فئة H القوية جداً، 6 أنواة حقيقية و 12 خيط معالجة مع تردد يصل إلى 4.30GHz وذاكرة كاش 9MB - أداء ممتاذ للمهام الثقيلة جداً).\n\nبطاقة الشاشة (GPU): NVIDIA GeForce MX130 (كارت شاشة منفصل للتعامل مع برامج التصميم، الهندسية، والمونتاج بمرونة).\n\nالذاكرة العشوائية (RAM): 8 Go DDR4 (قابلة للترقية حتى 32Go).\n\nالتخزين: SSD 256 Go NVMe M.2 (سرعة فائقة في الإقلاع وتشغيل التطبيقات المعقدة).\n\nالشاشة: 14 بوصة Full HD / HD.\n\nالمنافذ والتوصيل: Thunderbolt 3 / USB Type-C، منافذ USB 3.1، HDMI، VGA، منفذ شبكة RJ45، وقارئ بطاقات SD.",
-      "img": "https://raw.githubusercontent.com/samirinfodz-boop/technoinfodz-official/main/assets/products/1786352480934.jpg",
-      "subcat": "DELL"
-    },
-    {
       "id": "1786352596085",
       "name": "Dell Latitude 5500-I5 8265U - 8GB - 256GB SSD - 15.6\"EC",
       "price": "59000DA",
