@@ -609,16 +609,6 @@
       "trial_url": "https://github.com/samirinfodz-boop/technoinfodz-official/releases/download/TECHNO-GEST7.2026/TECHNO.GEST-2026.7.0-Demo.zip"
     },
     {
-      "id": "1786350882400",
-      "name": "Dell Latitude 3310-i5 8ème Gén | 8Go | SSD 256Go | 13.3\"EC",
-      "price": "48000DA",
-      "cat": "حواسب محمولة",
-      "icon": "📦",
-      "desc": "المواصفات التقنية:\n\nالمعالج: Intel Core i5 (الجيل الثامن i5-8265U رباعي النواة بثمانية خيوط معالجة - أداء ممتاز للعمل والمكتب).\n\nالذاكرة العشوائية (RAM): 8 Go DDR4 (قابلة للترقية وسريعة في المعالجة).\n\nالتخزين: SSD 256 Go NVMe (مساحة كافية وإقلاع سريع جداً للنظام والبرامج).\n\nالشاشة: 13.3 بوصة (حجم متوازن وسهل الحمل).\n\nالمنافذ: USB Type-C، USB 3.1، HDMI، منفذ شبكة RJ45، وقارئ بطاقات MicroSD.\n\nالبنية: هيكل قوي مع حوافظ متينة مخصصة للتحمل والاستخدام المستمر.",
-      "img": "https://raw.githubusercontent.com/samirinfodz-boop/technoinfodz-official/main/assets/products/1786350882400.jpg",
-      "subcat": "DELL"
-    },
-    {
       "id": "1786351061304",
       "name": "Dell Latitude 5290 laptop- i5-8350U | 8Go | SSD 256Go | 12.3\"EC",
       "price": "49000DA",
